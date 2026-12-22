@@ -154,9 +154,9 @@ Suggested evidence files:
 
 | Filename | Description |
 | --- | --- |
-| `01_sim_compile_log.png` | Compilation and simulation terminal output |
-| `02_gtkwave_signals.webp` | GTKWave waveform screenshot |
-| `03_validation_table.png` | Validation results and negative checks |
+| `sim_testbench.log` | Compilation and simulation output |
+| `sim_testbench.png` | GTKWave waveform screenshot |
+| `negative_checks.log` | Validation results and negative checks |
 
 #### 6. Upload the Project to GitHub
 
