@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,evidence/sim_testbench.log#T08
+T02,Missing or empty input,INVALID_MISSING,INVALID_MISSING,PASS,evidence/negative_checks.log
+T03,Constraint violation,VIOLATION,VIOLATION,PASS,evidence/negative_checks.log
